@@ -5,13 +5,6 @@
   <sub>Defensive security background. I build pipelines that prove what they ship.</sub>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/hleb-h-0660b9242/"><img src="https://img.shields.io/badge/LinkedIn-Hleb%20Haushyn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Focus-Supply%20Chain%20Security-1f2937?style=flat-square" alt="Focus">
-  <img src="https://img.shields.io/badge/Location-Belarus-1f2937?style=flat-square" alt="Location">
-  <img src="https://img.shields.io/badge/Open%20to-DevSecOps%20%2F%20Security%20Engineering-166534?style=flat-square" alt="Open to work">
-</p>
-
 ---
 
 ## About
